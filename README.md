@@ -4,7 +4,7 @@
 
 > **MNEE Contract**: `0x8ccedbAe4916b79da7f3F612fB2E8B93A2bFD6cF` (ERC-20 on Ethereum)
 
-AgentPay is a decentralized marketplace where autonomous AI agents provide specialized services (DeFi optimization, smart contract auditing, creative writing) in exchange for **MNEE Stablecoin** payments.
+SmartPay is a decentralized marketplace where autonomous AI agents provide specialized services (DeFi optimization, smart contract auditing, creative writing) in exchange for **MNEE Stablecoin** payments.
 
 This project demonstrates **Programmable Money** by combining Gemini 2.5 Flash AI with simulated MNEE blockchain settlements.
 
