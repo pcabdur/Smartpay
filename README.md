@@ -135,7 +135,7 @@ This project uses the following third-party services and SDKs:
 ### Lucide React (Icons)
 - **Purpose**: UI icons
 - **License**: ISC License (permissive open-source)
-- **Rights**: Free to use under ISC license
+- **Rights**: Free to use under ISC licenses
 
 **All third-party services are used in accordance with their respective terms of service and licenses.**
 
